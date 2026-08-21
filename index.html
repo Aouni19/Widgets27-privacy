@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy – Widgets 27</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #5a5a5a;
+    --line: #e4e4e4;
+    --accent: #3b6ef6;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  h1 {
+    font-size: 2.1rem;
+    margin-bottom: 4px;
+    letter-spacing: -0.01em;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 36px;
+  }
+  h2 {
+    font-size: 1.2rem;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    border-top: 1px solid var(--line);
+    padding-top: 28px;
+  }
+  h2:first-of-type { border-top: none; padding-top: 0; }
+  p, li { color: #2b2b2b; font-size: 0.98rem; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .app-name { font-weight: 600; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 0.92rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  th { color: var(--muted); font-weight: 600; }
+  .contact-box {
+    background: #f7f8fb;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-top: 12px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Privacy Policy</h1>
+  <div class="updated">Last updated: August 21, 2026 &nbsp;·&nbsp; Effective date: August 21, 2026</div>
+
+  <p>This Privacy Policy describes how <span class="app-name">Widgets 27 – Premium Widgets</span> ("the App", "we", "us", "our") collects, uses, and discloses information when you use the App. It also explains the rights available to you under the California Consumer Privacy Act (CCPA/CPRA), the EU General Data Protection Regulation (GDPR), and the California Online Privacy Protection Act (CalOPPA). By installing or using Widgets 27, you agree to the practices described in this policy.</p>
+
+  <h2>Information We Collect</h2>
+  <table>
+    <tr><th>Data</th><th>Why we collect it</th><th>Stored on our servers?</th></tr>
+    <tr>
+      <td>Precise or approximate location (GPS)</td>
+      <td>Used to fetch hyper-local weather, air quality (AQI), and sunrise/sunset times for the corresponding widgets</td>
+      <td>No — sent directly to the weather/AQI provider in real time, never stored by us</td>
+    </tr>
+    <tr>
+      <td>IP-based approximate location (fallback only)</td>
+      <td>Used only when GPS location isn't available or permission is denied, to estimate your city for weather widgets</td>
+      <td>No — your device's IP address is read by the fallback geolocation service directly; we never receive or store it</td>
+    </tr>
+    <tr>
+      <td>Wi-Fi &amp; network info (SSID, signal strength, link speed, connection type)</td>
+      <td>Displayed on the Wi-Fi/network status widgets</td>
+      <td>No — read on-device and never transmitted anywhere</td>
+    </tr>
+    <tr>
+      <td>Device screen-on usage (aggregate daily minutes)</td>
+      <td>Powers the "Display Use" widget</td>
+      <td>No — calculated and stored locally on your device only</td>
+    </tr>
+    <tr>
+      <td>Cached widget data (weather, AQI, screen-time figures)</td>
+      <td>Lets widgets render instantly without waiting on a network call</td>
+      <td>No — stored locally in the App's private on-device storage only</td>
+    </tr>
+    <tr>
+      <td>Purchase confirmation (one-time app price)</td>
+      <td>Widgets 27 is a paid app; Google Play processes your purchase when you install it</td>
+      <td>No — handled entirely by Google Play. We never see or store your payment details</td>
+    </tr>
+  </table>
+
+  <p>We do not collect your name, email address, phone number, physical address, contacts, calendar, photos, or any account/sign-in information — the App has no account system and requires no sign-in. We do not use analytics or crash-reporting tools, we show no ads, and we do not send marketing emails.</p>
+
+  <h2>Third-Party Services</h2>
+  <ul>
+    <li><strong>Open-Meteo</strong> (<a href="https://api.open-meteo.com/v1/forecast" target="_blank" rel="noopener">api.open-meteo.com</a> and <a href="https://air-quality-api.open-meteo.com/v1/air-quality" target="_blank" rel="noopener">air-quality-api.open-meteo.com</a>) — your device's coordinates are sent directly to Open-Meteo to retrieve weather forecasts, air quality index, and sunrise/sunset times. Open-Meteo states it does not collect, store, or share personal data or usage statistics from API requests. See <a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener">Open-Meteo's Terms &amp; Privacy</a>.</li>
+    <li><strong>IP-based geolocation fallbacks</strong> (ipwho.is, freeipapi.com, ip-api.com) — used only if GPS location is unavailable or denied. These services estimate your city from your device's IP address, which they receive directly from your network request; we do not collect or store this data ourselves.</li>
+    <li><strong>BigDataCloud reverse geocoding</strong> (api.bigdatacloud.net) — converts coordinates into a city/locality name for display, used as a fallback lookup only.</li>
+    <li><strong>Google Play</strong> — processes your one-time purchase of the App. Payment details are handled entirely by Google and are never seen by us.</li>
+  </ul>
+
+  <h2>Permissions the App Requests</h2>
+  <ul>
+    <li><strong>Location (fine &amp; coarse):</strong> used for hyper-local weather, AQI, and sunrise/sunset widgets. You can deny this and the App falls back to IP-based location or shows "Permission Required" on affected widgets.</li>
+    <li><strong>Internet / Network state / Wi-Fi state:</strong> required to fetch weather data and to read your current connection status and signal strength for network-related widgets.</li>
+    <li><strong>Foreground service / Foreground service (special use):</strong> keeps a background process alive so widget bitmaps (clocks, meters, weather) refresh continuously, as required by Android for apps that update home-screen widgets in real time.</li>
+    <li><strong>Post notifications:</strong> required on Android 13+ to display the persistent "Widgets 27 Active" notification that Android mandates while the foreground service is running.</li>
+    <li><strong>Usage access (special permission, granted separately in system settings):</strong> used only to total your daily screen-on minutes for the "Display Use" widget. We never see which specific apps you use — only an aggregate daily number, calculated and stored on your device.</li>
+  </ul>
+
+  <h2>Ads and Purchases</h2>
+  <p>Widgets 27 is a one-time paid app and does not show ads of any kind. The App also does not contain in-app purchases, subscriptions, or a paywall — your Google Play purchase unlocks the full app.</p>
+
+  <h2>Data Sharing and Sale</h2>
+  <p>We do not sell, rent, or trade your personal information to anyone. Location data is only sent to the weather/geolocation providers listed above, strictly to render the widgets you've placed on your home screen. No data is shared for advertising or marketing purposes.</p>
+
+  <h2>Your Rights Under CCPA / CPRA (California Residents)</h2>
+  <p>If you are a California resident, the California Consumer Privacy Act (as amended by the CPRA) gives you the right to:</p>
+  <ul>
+    <li>Know what personal information we collect, use, and disclose;</li>
+    <li>Request deletion of personal information we hold about you;</li>
+    <li>Correct inaccurate personal information;</li>
+    <li>Opt out of the "sale" or "sharing" of personal information — we do not sell or share personal information for cross-context behavioral advertising;</li>
+    <li>Non-discrimination for exercising any of these rights.</li>
+  </ul>
+  <p>To exercise these rights, contact us using the details at the end of this policy.</p>
+
+  <h2>Your Rights Under GDPR (EU / EEA / UK Users)</h2>
+  <p>If you are located in the European Union, European Economic Area, or United Kingdom, we process your location data on the basis of your consent (granted via the Android permission prompt) for the legitimate purpose of rendering the widgets you request. You have the right to:</p>
+  <ul>
+    <li>Access the personal data we hold about you;</li>
+    <li>Request rectification or erasure of your data;</li>
+    <li>Restrict or object to processing;</li>
+    <li>Data portability, where technically feasible;</li>
+    <li>Withdraw consent at any time (e.g. by denying location permission in system settings);</li>
+    <li>Lodge a complaint with your local data protection supervisory authority.</li>
+  </ul>
+
+  <h2>CalOPPA Compliance</h2>
+  <ul>
+    <li>This policy is publicly accessible at the URL where it is hosted, as required by CalOPPA.</li>
+    <li>We do not currently respond to browser "Do Not Track" signals, as there is no industry-standard mechanism for mobile apps to recognize them.</li>
+    <li>Users will be notified of material changes to this policy via an updated "Last updated" date on this page.</li>
+    <li>Users may review and request correction of their information by contacting us below.</li>
+  </ul>
+
+  <h2>Children's Privacy (COPPA)</h2>
+  <p>Widgets 27 is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal data, please contact us so we can remove it.</p>
+
+  <h2>Data Retention &amp; Deletion</h2>
+  <p>All cached data (weather, AQI, screen-time figures) is stored locally in the App's private storage. You can clear it at any time via Android Settings → Apps → Widgets 27 → Storage → Clear storage, or by uninstalling the App. Location requests are made in real time and are not retained by us.</p>
+
+  <h2>International Data Transfers</h2>
+  <p>Where data is processed by Google Play, Open-Meteo, or the fallback geolocation services, it may be transferred to and processed in countries other than your own, under each provider's own safeguards and privacy policy.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated "Last updated" date at the top.</p>
+
+  <h2>Contact Us</h2>
+  <div class="contact-box">
+    <p style="margin:0">If you have questions about this Privacy Policy or wish to exercise any of the rights above, contact us at:<br>
+    <strong>raoun857901@gmail.com</strong></p>
+  </div>
+
+</div>
+</body>
+</html>
